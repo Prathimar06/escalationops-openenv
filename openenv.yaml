@@ -1,0 +1,11 @@
+name: support_ops_env
+version: 0.1.0
+description: High-stakes support and escalation operations environment for training agents on triage, routing, and safe resolution.
+entrypoint: server.app:app
+dockerfile: Dockerfile
+tags:
+  - openenv
+  - escalation-ops
+  - customer-support
+  - security-triage
+  - agent-evals
